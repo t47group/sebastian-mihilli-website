@@ -8,7 +8,7 @@ html[lang="ar"]{--serif:'Amiri',serif;--sans:'Tajawal',sans-serif}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--ivory);color:var(--ink);font:17px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
-img{max-width:100%;display:block}
+img{max-width:100%;display:block;height:auto}
 a{color:inherit}
 .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
 h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.1;margin:0 0 .45em;color:var(--navy)}
