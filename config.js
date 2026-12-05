@@ -25,7 +25,7 @@ window.SITE = {
   // Anonymous, cookie-free click counts (optional). Create a free site at
   // goatcounter.com and put its code here, e.g. "sebastianmihilli".
   // Counts: donate clicks, shares, language picks. No names, no amounts.
-  analytics: { goatcounter: "" },
+  analytics: { goatcounter: "sebastianmihilli" },
 
   // Tax credit limits by year. Add next year's row when ACSTO publishes it,
   // then change currentTaxYear.

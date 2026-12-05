@@ -39,8 +39,8 @@ window.I18N.es = {
 
   faith_eyebrow: "Su camino de fe",
   faith_title: "De la pila bautismal a la preparatoria.",
-  t1_b: "Bautismo", t1: "Bautizado en la Basílica, donde comenzó su camino de fe.",
-  t2_b: "Primera Comunión", t2: "Recibió su Primera Comunión en la Basílica.",
+  t1_b: "Bautismo", t1: "Bautizado en la Basílica de St. Mary en Phoenix, donde comenzó su camino de fe.",
+  t2_b: "Primera Comunión", t2: "Recibió su Primera Comunión en la Basílica de St. Mary.",
   t3_b: "Kínder – 8.º grado", t3: "Emmanuel Lutheran School. Nueve años de fe, amistades, deporte y música.",
   t4_b: "2027 – {grad}", t4: "Arizona Lutheran Academy. Cuatro años más de aprendizaje centrado en Cristo.",
   verse: "“Instruye al niño en su carrera: aun cuando fuere viejo no se apartará de ella.”",

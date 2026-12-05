@@ -39,8 +39,8 @@ window.I18N.en = {
 
   faith_eyebrow: "His walk in faith",
   faith_title: "From the baptismal font to high school.",
-  t1_b: "Baptism", t1: "Baptized at the Basilica, where his walk in faith began.",
-  t2_b: "First Holy Communion", t2: "Received his First Holy Communion at the Basilica.",
+  t1_b: "Baptism", t1: "Baptized at St. Mary's Basilica in Phoenix, where his walk in faith began.",
+  t2_b: "First Holy Communion", t2: "Received his First Holy Communion at St. Mary's Basilica.",
   t3_b: "Kindergarten – 8th grade", t3: "Emmanuel Lutheran School. Nine years of faith, friendships, sports and music.",
   t4_b: "2027 – {grad}", t4: "Arizona Lutheran Academy. Four more years of Christ-centered learning.",
   verse: "“Train up a child in the way he should go: and when he is old, he will not depart from it.”",
